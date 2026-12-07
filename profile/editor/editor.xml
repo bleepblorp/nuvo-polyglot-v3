@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editors>
+  <editor id="bool" type="bool" />
+
+  <editor id="I+nuvo_pwr" type="I+range">
+    <range uom="25" min="0" max="1">
+      <val val="0">Off</val>
+      <val val="1">On</val>
+    </range>
+  </editor>
+
+  <editor id="I+nuvo_source" type="I+range">
+    <range uom="25" min="1" max="4">
+      <val val="1">Source 1</val>
+      <val val="2">Source 2</val>
+      <val val="3">Source 3</val>
+      <val val="4">Source 4</val>
+    </range>
+  </editor>
+
+  <editor id="I+nuvo_volume" type="I+range">
+    <range uom="25" min="0" max="79">
+      <val val="0">Max</val>
+      <val val="40">-40 dB</val>
+      <val val="79">Mute</val>
+    </range>
+  </editor>
+
+  <editor id="I+nuvo_eq" type="I+range">
+    <range uom="56" min="-12" max="12">
+      <val val="-12">-12 dB</val>
+      <val val="-6">-6 dB</val>
+      <val val="0">Flat</val>
+      <val val="6">+6 dB</val>
+      <val val="12">+12 dB</val>
+    </range>
+  </editor>
+
+  <editor id="I+nuvo_fw" type="I+range">
+    <range uom="25" min="0" max="99" />
+  </editor>
+</editors>

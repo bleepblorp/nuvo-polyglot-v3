@@ -1,0 +1,37 @@
+NAME = Nuvo Simplese
+DESC = Control one or more Nuvo Simplese whole-house audio controllers via a Global Caché GC-100 raw serial passthrough. Two controllers (Downstairs / Upstairs) with four zones each by default.
+
+NUVO_CTRL = Nuvo Controller
+NUVO_ZONE = Nuvo Zone
+
+ST = Status
+PWR = Power
+SRC = Source
+GRP = Source Group
+VOL = Volume
+MUTE = Mute
+BASS = Bass
+TREB = Treble
+GV0 = Firmware Major
+GV1 = Firmware Minor
+
+ALLOFF = All Off
+ALL_MUTE_ON = All Mute On
+ALL_MUTE_OFF = All Mute Off
+QUERY_ALL = Query All
+
+DON = On
+DOF = Off
+SET_SRC = Set Source
+SET_VOL = Set Volume
+VOL_UP = Volume Up
+VOL_DN = Volume Down
+MUTE_ON = Mute On
+MUTE_OFF = Mute Off
+SET_BASS = Set Bass
+SET_TREB = Set Treble
+GRP_ON = Source Group On
+GRP_OFF = Source Group Off
+QUERY = Query
+
+DISCOVER = Discover

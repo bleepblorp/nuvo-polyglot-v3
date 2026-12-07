@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodeDefs>
+  <nodeDef id="nuvo_ctrl" type="0" config="NUVO_CTRL">
+    <sts>
+      <st id="ST" editor="bool" />
+      <st id="GV0" editor="I+nuvo_fw" />
+      <st id="GV1" editor="I+nuvo_fw" />
+    </sts>
+    <cmds>
+      <cmd id="ALLOFF" />
+      <cmd id="ALL_MUTE_ON" />
+      <cmd id="ALL_MUTE_OFF" />
+      <cmd id="QUERY_ALL" />
+      <cmd id="DISCOVER" />
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="nuvo_zone" type="0.1" config="NUVO_ZONE">
+    <sts>
+      <st id="ST" editor="bool" />
+      <st id="PWR" editor="I+nuvo_pwr" />
+      <st id="SRC" editor="I+nuvo_source" />
+      <st id="GRP" editor="bool" />
+      <st id="VOL" editor="I+nuvo_volume" />
+      <st id="MUTE" editor="bool" />
+      <st id="BASS" editor="I+nuvo_eq" />
+      <st id="TREB" editor="I+nuvo_eq" />
+    </sts>
+    <cmds>
+      <cmd id="DON" />
+      <cmd id="DOF" />
+      <cmd id="SET_SRC" uom="25">
+        <p id="source" editor="I+nuvo_source" init="1" />
+      </cmd>
+      <cmd id="SET_VOL" uom="25">
+        <p id="volume" editor="I+nuvo_volume" init="30" />
+      </cmd>
+      <cmd id="VOL_UP" />
+      <cmd id="VOL_DN" />
+      <cmd id="MUTE_ON" />
+      <cmd id="MUTE_OFF" />
+      <cmd id="SET_BASS" uom="56">
+        <p id="bass" editor="I+nuvo_eq" init="0" />
+      </cmd>
+      <cmd id="SET_TREB" uom="56">
+        <p id="treble" editor="I+nuvo_eq" init="0" />
+      </cmd>
+      <cmd id="GRP_ON" />
+      <cmd id="GRP_OFF" />
+      <cmd id="QUERY" />
+      <cmd id="DISCOVER" />
+    </cmds>
+  </nodeDef>
+</nodeDefs>

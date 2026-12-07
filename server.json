@@ -1,0 +1,15 @@
+{
+    "id": "nuvo-polyglot-v3",
+    "name": "Nuvo Simplese",
+    "brand": "Nuvo",
+    "description": "Control Nuvo Simplese (NV-A4D) whole-house audio controllers via a Global Caché GC-100 raw serial passthrough.",
+    "author": "bleepblorp",
+    "license": "GPL-3.0",
+    "version": "0.2.0",
+    "homepage": "https://github.com/bleepblorp/nuvo-polyglot-v3",
+    "executable": "nuvo-polyglot.py",
+    "install": "install.sh",
+    "config": "POLYGLOT_CONFIG.md",
+    "tags": ["audio", "amplifier", "multi-zone", "whole-house"],
+    "credits": "Built on the Nuvo Simplese NV-A4D Serial Control Protocol (rev 0.4, April 2006), the Global Caché GC-100 raw serial passthrough, and Universal Devices' PG3x framework."
+}

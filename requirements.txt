@@ -1,0 +1,2 @@
+# udi_interface is provided by the PG3x framework on the eisy host.
+# No pip-installable dependencies are required at this time.
